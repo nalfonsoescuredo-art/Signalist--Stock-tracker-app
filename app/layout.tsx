@@ -13,8 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Signalist",
-  description: "Track real time stock prices, get personalized alerts and explore detailed company insights.",
+  title: "Stoxify",
+  description: "Track stock prices in real time, set custom alerts, and analyze key company metrics.",
 };
 
 export default function RootLayout({
